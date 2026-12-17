@@ -1,1 +1,1 @@
-# DSA
+# DSA Linear Search
